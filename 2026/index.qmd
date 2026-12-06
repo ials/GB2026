@@ -5,6 +5,13 @@ format: html
 ---
 
 ::: {.callout-important collapse=true}
+## 📢 Notas Examen 1
+
+![](../figures/GB2026-EXAMEN1.png)
+
+:::
+
+::: {.callout-important collapse=true}
 ## 📢 Plazo de entrega de evaluaciones finales: 3 de Diciembre
 
 - El [Informe No. 2](https://drive.google.com/drive/folders/1H3-7y1M46ErRWC_Up_57UHs6U4N_yOoO?usp=sharing) consta de dos cuadernos (mapa de produccion agrícola y geomorfometría).
@@ -14,9 +21,9 @@ format: html
 :::
 
 ::: {.callout-important collapse=true}
-## 📢 Informe No. 1
+## 📢 Notas Informe No. 1
 
-![](GB_INFORME1.png)
+![](../figures/GB2026-INFORME1.png)
 
 :::
 
