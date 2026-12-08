@@ -5,6 +5,13 @@ format: html
 ---
 
 ::: {.callout-important collapse=true}
+## 📢 Notas Examen 2
+
+![](../figures/GB2026-EXAMEN2.png)
+
+:::
+
+::: {.callout-important collapse=true}
 ## 📢 Notas Examen 1
 
 ![](../figures/GB2026-EXAMEN1.png)
