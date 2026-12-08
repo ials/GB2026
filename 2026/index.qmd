@@ -5,7 +5,7 @@ format: html
 ---
 
 ::: {.callout-important collapse=true}
-## 📢 Notas Examen 2
+## 📢 Notas Informe 2
 
 ![](../figures/GB2026-INFORME2.png)
 
