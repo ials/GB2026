@@ -5,6 +5,13 @@ format: html
 ---
 
 ::: {.callout-important collapse=true}
+## 📢 Notas Finales
+
+![](../figures/ActaGB2026.png)
+:::
+
+
+::: {.callout-important collapse=true}
 ## 📢 Notas Informe 2
 
 ![](../figures/GB2026-INFORME2.png)
